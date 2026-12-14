@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/orbit-docs-demo/_next/static/chunks/2obasgnt5txs7.js"
+3:"/orbit-docs-demo/_next/static/chunks/2silju698mq8u.js"
+4:I[2971,["$2","$3"],"Header"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:I[22016,["$2","$3"],""]
+8:I[13041,["$2","$3"],"SearchDialog"]
+f:I[97367,["$2","$3"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$2","$3"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$2","$3"],"$15"]
+17:I[27201,["$2","$3"],"IconMark"]
+:HL["/orbit-docs-demo/_next/static/chunks/1k3yrajpuxnxh.css","style"]
+a:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto flex min-h-[70vh] max-w-xl flex-col items-center justify-center px-6 text-center","children":[["$","p",null,{"className":"font-mono text-sm font-medium text-brand-600 dark:text-brand-400","children":"404"}],["$","h1",null,{"className":"mt-3 text-3xl font-bold tracking-tight text-slate-900 dark:text-white","children":"Page not found"}],["$","p",null,{"className":"mt-3 text-slate-600 dark:text-slate-400","children":"This page doesn't exist or has moved. Try searching the docs."}],["$","$L7",null,{"href":"/docs","className":"mt-8 inline-flex h-10 items-center rounded-lg bg-brand-600 px-4 text-sm font-semibold text-white hover:bg-brand-700","children":"Go to the docs"}]]}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$a"}}]]
+b:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/orbit-docs-demo/_next/static/chunks/1k3yrajpuxnxh.css","precedence":"next"}],["$","script","script-0",{"src":"/orbit-docs-demo/_next/static/chunks/2obasgnt5txs7.js","async":true}],["$","script","script-1",{"src":"/orbit-docs-demo/_next/static/chunks/2silju698mq8u.js","async":true}]],["$","html",null,{"lang":"en","className":"T19VSG_variable _8Li5zG_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var q=new URLSearchParams(location.search).get('theme');if(q==='dark'||q==='light')localStorage.setItem('orbit-theme',q);var t=localStorage.getItem('orbit-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}})()"}}]}],["$","body",null,{"className":"min-h-screen font-sans","children":[["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","main",null,{"className":"mx-auto flex min-h-[70vh] max-w-xl flex-col items-center justify-center px-6 text-center","children":[["$","p",null,{"className":"font-mono text-sm font-medium text-brand-600 dark:text-brand-400","children":"404"}],["$","h1",null,{"className":"mt-3 text-3xl font-bold tracking-tight text-slate-900 dark:text-white","children":"Page not found"}],["$","p",null,{"className":"mt-3 text-slate-600 dark:text-slate-400","children":"This page doesn't exist or has moved. Try searching the docs."}],["$","$L7",null,{"href":"/docs","className":"mt-8 inline-flex h-10 items-center rounded-lg bg-brand-600 px-4 text-sm font-semibold text-white hover:bg-brand-700","children":"Go to the docs"}]]}],[]]}],["$","$L8",null,{}]]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Orbit Docs"}],["$","meta","1",{"name":"description","content":"Guides and API reference for building with the Orbit platform."}],["$","link","2",{"rel":"icon","href":"/orbit-docs-demo/icon.svg?icon.3ahevr7wy6ox8.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$a"}},"u":"$@19","b":"RUyFfOn51TVPkw5K53A_X"}
+11:null
+a:300
+19:true
+a:C
+c:"$undefined"
+9:"$undefined"
+18:"$undefined"
+12:"$undefined"
